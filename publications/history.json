@@ -98,5 +98,15 @@
       "name": "k51qzi5uqu5dkkce5c4ypc8o1xsrybtdhfae3ec2f3nbhz5ht1c4msv89ftm5c",
       "resolvedCid": "bafkreihiopnqf2cpqgszgk5y547tjg5yxoxte73bd2j7edweg7mcf3lbnu"
     }
+  },
+  {
+    "buildId": "20261208T055443Z",
+    "publishedAt": "2026-12-08T05:57:01.830Z",
+    "manifestCid": "bafkreibrimqggqjmantvn36tsp2otlitjepozoqyoxp5wxgxsdjlygrklu",
+    "rootCid": "bafybeic5jue2oyt2d7s4fkssu4cjy25b7cs6psykojli7smttininfzmfu",
+    "ipns": {
+      "name": "k51qzi5uqu5dkkce5c4ypc8o1xsrybtdhfae3ec2f3nbhz5ht1c4msv89ftm5c",
+      "resolvedCid": "bafkreibrimqggqjmantvn36tsp2otlitjepozoqyoxp5wxgxsdjlygrklu"
+    }
   }
 ]

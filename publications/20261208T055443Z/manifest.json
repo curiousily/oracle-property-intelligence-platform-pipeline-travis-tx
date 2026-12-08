@@ -1,0 +1,161 @@
+{
+  "schema": "travis-oracle.artifact-manifest.v1",
+  "build_id": "20261208T055443Z",
+  "created_at": "2026-12-08T05:57:01.410Z",
+  "root": {
+    "name": "/",
+    "cid": "bafybeic5jue2oyt2d7s4fkssu4cjy25b7cs6psykojli7smttininfzmfu",
+    "kind": "directory",
+    "codec": "dag-pb",
+    "size": 171698295
+  },
+  "objects": [
+    {
+      "name": "build.json",
+      "cid": "bafkreibmhqbzgtnmh2wyhvdhdft4rlr3ghmvpuhomel25uy5bsb7vxsd44",
+      "kind": "file",
+      "codec": "raw",
+      "size": 2501,
+      "sha256": "2c3c03934dac3ead83d4671967c8ae3b31d957d0ee6117aed31d0c83fade43e7"
+    },
+    {
+      "name": "coverage.json",
+      "cid": "bafkreighxazx2dk4z43itnfnavqfk6irovqgozoestbyh5gmctbkinjave",
+      "kind": "file",
+      "codec": "raw",
+      "size": 2871,
+      "sha256": "c7b8337d0d5ccf3689b4ad056055791175606765c494c383f4cc14c2a43520a9"
+    },
+    {
+      "name": "runs.json",
+      "cid": "bafybeiemb34ahixnxlhzaouixlbvl2onq3iir2x5pesrm6w4gtav57vvbi",
+      "kind": "file",
+      "codec": "dag-pb",
+      "size": 294557,
+      "sha256": "a170996f3d1aadf58b924cb60ec0ea7510388203c77838f6d314a08c01c8720e"
+    },
+    {
+      "name": "samples",
+      "cid": "bafybeicimbgwtitc7fbof6alcp3uhmynjqlex24jpgq4eqkta35whmpw2e",
+      "kind": "directory",
+      "codec": "dag-pb",
+      "size": 32456
+    },
+    {
+      "name": "samples/aged-roofs.csv",
+      "cid": "bafkreibmozujoqhk3h76l5mxnfxlfsq7rzwmwuamncn4sgqri6ydc5dc2m",
+      "kind": "file",
+      "codec": "raw",
+      "size": 12988,
+      "sha256": "2c76689740ead9ffe5f597696eb2ca1f8e6ccb500c689bc91a1147b0317462d3"
+    },
+    {
+      "name": "samples/long-open-roofing-permits.csv",
+      "cid": "bafkreiea3c2i7iuakafoa7qg6dq62yeo6i7bztr3cvrzzzrk5f6gio6fzy",
+      "kind": "file",
+      "codec": "raw",
+      "size": 19468,
+      "sha256": "80d8b48fa280500ae07e06f0e1ed608ef23e1cce3b15639ce62ae97c643bc5ce"
+    },
+    {
+      "name": "sources.json",
+      "cid": "bafkreifdf364gw3g74rdt6szrnw7lyr3mewhj2id7o45h3ewkaryqppzk4",
+      "kind": "file",
+      "codec": "raw",
+      "size": 8720,
+      "sha256": "a32efdc35b66ff2239fa598b6df5e23b612c74e903fbb9d3ec965023883df957"
+    },
+    {
+      "name": "tables",
+      "cid": "bafybeicd2vb4bybvq2g7siai5qkn2gyewizuzr3x5h2xw6udqgxz7hoh7e",
+      "kind": "directory",
+      "codec": "dag-pb",
+      "size": 171357190
+    },
+    {
+      "name": "tables/businesses.parquet",
+      "cid": "bafybeierwfd24u72hwqtaba7t3hw2dcc5vxhbblnfn2q5z7s27tfivyhk4",
+      "kind": "file",
+      "codec": "dag-pb",
+      "size": 2717254,
+      "sha256": "de38c3682c933b05c3f5801d088f9efe80935930c596bd8ac82d150e6663c353"
+    },
+    {
+      "name": "tables/contractors.parquet",
+      "cid": "bafybeigmynywsfm2cb6vdbuw5kgql5fprg6v6dh5vmbfho7u2lonvvyriy",
+      "kind": "file",
+      "codec": "dag-pb",
+      "size": 1822724,
+      "sha256": "dde165f0e43e5a178a762d184fdf07dee43ce71eab8cead30c9499570ea6a8bc"
+    },
+    {
+      "name": "tables/hail_events.parquet",
+      "cid": "bafkreicc2vr3ssq5jgkpelosrmzdl3ktsiq3jm24fi67ltaavwocbnuau4",
+      "kind": "file",
+      "codec": "raw",
+      "size": 17502,
+      "sha256": "42d563b94a1d4994f22dd28b3235ed539221b4b35c2a3df5cc00ad9c20b680a7"
+    },
+    {
+      "name": "tables/owners.parquet",
+      "cid": "bafybeidx474wutrr4axo2wacdsch6bw2sfmceymt5r3op7exyqb3krgmiy",
+      "kind": "file",
+      "codec": "dag-pb",
+      "size": 18524071,
+      "sha256": "b7992165366f34a8cf9f908a9ee9e1ba2c1b5381066ad716d9ad5dfe06cbc1f6"
+    },
+    {
+      "name": "tables/permits.parquet",
+      "cid": "bafybeibzyy47nzc2uto34254wxzt675bjdnjpgdqapaj62bp43fq6ezplq",
+      "kind": "file",
+      "codec": "dag-pb",
+      "size": 108111122,
+      "sha256": "d2810f8e435f6033d2adcacd647839e146b412cea07ac3a667b683029c02747d"
+    },
+    {
+      "name": "tables/properties.parquet",
+      "cid": "bafybeid57t6wlhrj4g77xhxqpbedjcr3b5ksd32ccldgj4powfkxafsptm",
+      "kind": "file",
+      "codec": "dag-pb",
+      "size": 37585810,
+      "sha256": "d236428d3f7511d3b0ddbd54a31b05da6c71422706b449b1fe61f8db3082f82c"
+    },
+    {
+      "name": "tables/roofing_permits.parquet",
+      "cid": "bafybeifupctqiyghz7yn3xq564uovi4fes7dt3plf2qrvk36wmlrynumhq",
+      "kind": "file",
+      "codec": "dag-pb",
+      "size": 2578707,
+      "sha256": "83839bde72fb91024e8984c150c46d41d1e86b80b25107e5b8604af83026ecb4"
+    }
+  ],
+  "car": {
+    "name": "travis-oracle-20261208T055443Z.car",
+    "size": 171758819,
+    "sha256": "5c18ef0f89b5f951d4dfb84a3dbe1245a7b2ab6e021016f6eceaded553bffbfa",
+    "root": "bafybeic5jue2oyt2d7s4fkssu4cjy25b7cs6psykojli7smttininfzmfu",
+    "url": "https://github.com/curiousily/oracle-property-intelligence-platform-pipeline-travis-tx/releases/download/travis-oracle-20261208T055443Z/travis-oracle-20261208T055443Z.car"
+  },
+  "dag": {
+    "cid_version": 1,
+    "multibase": "base32",
+    "hash": "sha2-256",
+    "chunker": "fixed-size, 262144 bytes",
+    "layout": "balanced, 174 links per node",
+    "raw_leaves": true
+  },
+  "pins": [
+    {
+      "provider": "filebase",
+      "cid": "bafybeic5jue2oyt2d7s4fkssu4cjy25b7cs6psykojli7smttininfzmfu"
+    },
+    {
+      "provider": "pinata",
+      "cid": "bafybeic5jue2oyt2d7s4fkssu4cjy25b7cs6psykojli7smttininfzmfu"
+    }
+  ],
+  "previous": {
+    "manifest_cid": "bafkreihiopnqf2cpqgszgk5y547tjg5yxoxte73bd2j7edweg7mcf3lbnu",
+    "root_cid": "bafybeiet3d3pbl55n4oeber6dgmzvtzo6cbsms4ermskrdwkyj4pp7xy7u"
+  }
+}
