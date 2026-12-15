@@ -1,0 +1,519 @@
+{
+  "publication": {
+    "buildId": "20261215T135221Z",
+    "publishedAt": "2026-12-15T13:54:34.938Z",
+    "manifestCid": "bafkreibv5clhplwtcex33bc27s55rzpv4uitlchm7ohdqogfffwizzpasu",
+    "rootCid": "bafybeieuv3buwr3eashq7xz26jlmyqqhcrn66watghjcl4ybuy247cjteu",
+    "ipns": {
+      "name": "k51qzi5uqu5dkkce5c4ypc8o1xsrybtdhfae3ec2f3nbhz5ht1c4msv89ftm5c",
+      "resolvedCid": "bafkreibv5clhplwtcex33bc27s55rzpv4uitlchm7ohdqogfffwizzpasu"
+    }
+  },
+  "manifest": {
+    "schema": "travis-oracle.artifact-manifest.v1",
+    "build_id": "20261215T135221Z",
+    "created_at": "2026-12-15T13:54:34.187Z",
+    "root": {
+      "name": "/",
+      "cid": "bafybeieuv3buwr3eashq7xz26jlmyqqhcrn66watghjcl4ybuy247cjteu",
+      "kind": "directory",
+      "codec": "dag-pb",
+      "size": 171840478
+    },
+    "objects": [
+      {
+        "name": "build.json",
+        "cid": "bafkreid2fwu34sazdeqpltubplja23uxwz4em6weg3gpfze4rdaqjxgcu4",
+        "kind": "file",
+        "codec": "raw",
+        "size": 2501,
+        "sha256": "7a2da9be48191920f5ce817ad20d6e97b678467ac436ccf2e49c88c104dcc2a7"
+      },
+      {
+        "name": "coverage.json",
+        "cid": "bafkreifz3kvce2u54cmdbrkrfyfk6vkuaixh4ri6amaavwndabhu64eure",
+        "kind": "file",
+        "codec": "raw",
+        "size": 2871,
+        "sha256": "b9daaa226a9de09830c5512e0aaf5554022e7e451e03000ad9a3004f4f709489"
+      },
+      {
+        "name": "runs.json",
+        "cid": "bafybeicqkdbq7yswxdqvpwnbr33yygtl6f2zvk65pz4rotb6pvgfkhlhve",
+        "kind": "file",
+        "codec": "dag-pb",
+        "size": 340435,
+        "sha256": "aa65d28d6b75b68da2d4d406137efb86d2dfb09a2283292cbf787dedf650bc62"
+      },
+      {
+        "name": "samples",
+        "cid": "bafybeigodiylr3whtfdrp3xz7b7hxqqu7qkra5mr4cdufl2dpbfpyclaeu",
+        "kind": "directory",
+        "codec": "dag-pb",
+        "size": 32461
+      },
+      {
+        "name": "samples/aged-roofs.csv",
+        "cid": "bafkreifrnp23ah6obvofnc7tso24ubd55usi537gcopb6lrjfakcytmrdm",
+        "kind": "file",
+        "codec": "raw",
+        "size": 12993,
+        "sha256": "b16bf5b01fce0d5c568bf393b5ca047ded248eefe6139e1f2e2928142c4d911b"
+      },
+      {
+        "name": "samples/long-open-roofing-permits.csv",
+        "cid": "bafkreieyf3zk3jnxo74wdu4cbrnsdl2763szbzz6csuisbv6tz345btvcy",
+        "kind": "file",
+        "codec": "raw",
+        "size": 19468,
+        "sha256": "982ef2ada5b777f961d3820c5b21af5ff6e590e73e14a88906be9e77ce867516"
+      },
+      {
+        "name": "sources.json",
+        "cid": "bafkreifdf364gw3g74rdt6szrnw7lyr3mewhj2id7o45h3ewkaryqppzk4",
+        "kind": "file",
+        "codec": "raw",
+        "size": 8720,
+        "sha256": "a32efdc35b66ff2239fa598b6df5e23b612c74e903fbb9d3ec965023883df957"
+      },
+      {
+        "name": "tables",
+        "cid": "bafybeicot335venaq2ohmkpbtihxasyuxmz73v5gweciaesa7yilt5ts4e",
+        "kind": "directory",
+        "codec": "dag-pb",
+        "size": 171453490
+      },
+      {
+        "name": "tables/businesses.parquet",
+        "cid": "bafybeie5yqcskfnul7scxcdgkl45goaqze4swzjbffme5iktfggrqguvmy",
+        "kind": "file",
+        "codec": "dag-pb",
+        "size": 2722776,
+        "sha256": "b66cc8b1a2ed0b8436b46781b82f856c715c4335be9c36f8f8b8917e1d15e5fc"
+      },
+      {
+        "name": "tables/contractors.parquet",
+        "cid": "bafybeifr3dkp2wpn2hsf5q5ol5a2y2jhaak4wtncmpcdxdjwcye2syv6cy",
+        "kind": "file",
+        "codec": "dag-pb",
+        "size": 1824809,
+        "sha256": "f45911d79e92d7734939eb696c5f156809d267f478cbcc5f707e6d7aaba6de20"
+      },
+      {
+        "name": "tables/hail_events.parquet",
+        "cid": "bafkreicc2vr3ssq5jgkpelosrmzdl3ktsiq3jm24fi67ltaavwocbnuau4",
+        "kind": "file",
+        "codec": "raw",
+        "size": 17502,
+        "sha256": "42d563b94a1d4994f22dd28b3235ed539221b4b35c2a3df5cc00ad9c20b680a7"
+      },
+      {
+        "name": "tables/owners.parquet",
+        "cid": "bafybeibbqzcr5m4wrayrwyr77htvvswnm4lka3cmzitcsgfnjgpvb6bbgm",
+        "kind": "file",
+        "codec": "dag-pb",
+        "size": 18528256,
+        "sha256": "8699a7be3b87e738290766e5856bf161516a109ebcae01529769f1c1fef201d5"
+      },
+      {
+        "name": "tables/permits.parquet",
+        "cid": "bafybeibiv4okos2anj54l75xxz2dcehamqsobss2jwlcez3bc5l2ilmmdu",
+        "kind": "file",
+        "codec": "dag-pb",
+        "size": 108187324,
+        "sha256": "b95b49f7cab9129ee8cac38c69892102e522e09c80facdc38f76a694d856d907"
+      },
+      {
+        "name": "tables/properties.parquet",
+        "cid": "bafybeidm3r63mpkcd5f6ttr6xlztwfgnslcxtkuhjhry3ww4bxnfz3smy4",
+        "kind": "file",
+        "codec": "dag-pb",
+        "size": 37591987,
+        "sha256": "1180df46bafdf29eacc5c099616c044c8e972aff7ea55fb7ce1ea44f581188ff"
+      },
+      {
+        "name": "tables/roofing_permits.parquet",
+        "cid": "bafybeihimdi5vvwezfrmceed37xy2wusgwnykchtpvsbo7bpizbzh5qcpi",
+        "kind": "file",
+        "codec": "dag-pb",
+        "size": 2580836,
+        "sha256": "08fd076c8871124a79352333bd275ea1301de44f3fb4846f4b8ffa549c97b927"
+      }
+    ],
+    "car": {
+      "name": "travis-oracle-20261215T135221Z.car",
+      "size": 171901002,
+      "sha256": "4d6507333710f9f7a26d6469027eaa0f64f6cc882ffd2acd16a0bf96961b4cc6",
+      "root": "bafybeieuv3buwr3eashq7xz26jlmyqqhcrn66watghjcl4ybuy247cjteu",
+      "url": "https://github.com/curiousily/oracle-property-intelligence-platform-pipeline-travis-tx/releases/download/travis-oracle-20261215T135221Z/travis-oracle-20261215T135221Z.car"
+    },
+    "dag": {
+      "cid_version": 1,
+      "multibase": "base32",
+      "hash": "sha2-256",
+      "chunker": "fixed-size, 262144 bytes",
+      "layout": "balanced, 174 links per node",
+      "raw_leaves": true
+    },
+    "pins": [
+      {
+        "provider": "filebase",
+        "cid": "bafybeieuv3buwr3eashq7xz26jlmyqqhcrn66watghjcl4ybuy247cjteu"
+      },
+      {
+        "provider": "pinata",
+        "cid": "bafybeieuv3buwr3eashq7xz26jlmyqqhcrn66watghjcl4ybuy247cjteu"
+      }
+    ],
+    "previous": {
+      "manifest_cid": "bafkreibrimqggqjmantvn36tsp2otlitjepozoqyoxp5wxgxsdjlygrklu",
+      "root_cid": "bafybeic5jue2oyt2d7s4fkssu4cjy25b7cs6psykojli7smttininfzmfu"
+    }
+  },
+  "verification": [
+    {
+      "name": "/",
+      "cid": "bafybeieuv3buwr3eashq7xz26jlmyqqhcrn66watghjcl4ybuy247cjteu",
+      "gateway": "https://ipfs.orbitor.dev",
+      "status": "verified",
+      "httpStatus": 200,
+      "bytes": 335,
+      "checkedAt": "2026-12-15T13:54:35.327Z"
+    },
+    {
+      "name": "/",
+      "cid": "bafybeieuv3buwr3eashq7xz26jlmyqqhcrn66watghjcl4ybuy247cjteu",
+      "gateway": "https://gw.ipfs-lens.dev",
+      "status": "verified",
+      "httpStatus": 200,
+      "bytes": 335,
+      "checkedAt": "2026-12-15T13:54:36.094Z"
+    },
+    {
+      "name": "build.json",
+      "cid": "bafkreid2fwu34sazdeqpltubplja23uxwz4em6weg3gpfze4rdaqjxgcu4",
+      "gateway": "https://ipfs.orbitor.dev",
+      "status": "verified",
+      "httpStatus": 200,
+      "bytes": 2501,
+      "checkedAt": "2026-12-15T13:54:36.359Z"
+    },
+    {
+      "name": "build.json",
+      "cid": "bafkreid2fwu34sazdeqpltubplja23uxwz4em6weg3gpfze4rdaqjxgcu4",
+      "gateway": "https://gw.ipfs-lens.dev",
+      "status": "verified",
+      "httpStatus": 200,
+      "bytes": 2501,
+      "checkedAt": "2026-12-15T13:54:36.656Z"
+    },
+    {
+      "name": "coverage.json",
+      "cid": "bafkreifz3kvce2u54cmdbrkrfyfk6vkuaixh4ri6amaavwndabhu64eure",
+      "gateway": "https://ipfs.orbitor.dev",
+      "status": "verified",
+      "httpStatus": 200,
+      "bytes": 2871,
+      "checkedAt": "2026-12-15T13:54:36.939Z"
+    },
+    {
+      "name": "coverage.json",
+      "cid": "bafkreifz3kvce2u54cmdbrkrfyfk6vkuaixh4ri6amaavwndabhu64eure",
+      "gateway": "https://gw.ipfs-lens.dev",
+      "status": "verified",
+      "httpStatus": 200,
+      "bytes": 2871,
+      "checkedAt": "2026-12-15T13:54:37.350Z"
+    },
+    {
+      "name": "runs.json",
+      "cid": "bafybeicqkdbq7yswxdqvpwnbr33yygtl6f2zvk65pz4rotb6pvgfkhlhve",
+      "gateway": "https://ipfs.orbitor.dev",
+      "status": "verified",
+      "httpStatus": 200,
+      "bytes": 340435,
+      "checkedAt": "2026-12-15T13:54:37.815Z"
+    },
+    {
+      "name": "runs.json",
+      "cid": "bafybeicqkdbq7yswxdqvpwnbr33yygtl6f2zvk65pz4rotb6pvgfkhlhve",
+      "gateway": "https://gw.ipfs-lens.dev",
+      "status": "verified",
+      "httpStatus": 200,
+      "bytes": 340435,
+      "checkedAt": "2026-12-15T13:54:38.999Z"
+    },
+    {
+      "name": "samples",
+      "cid": "bafybeigodiylr3whtfdrp3xz7b7hxqqu7qkra5mr4cdufl2dpbfpyclaeu",
+      "gateway": "https://ipfs.orbitor.dev",
+      "status": "verified",
+      "httpStatus": 200,
+      "bytes": 138,
+      "checkedAt": "2026-12-15T13:54:39.479Z"
+    },
+    {
+      "name": "samples",
+      "cid": "bafybeigodiylr3whtfdrp3xz7b7hxqqu7qkra5mr4cdufl2dpbfpyclaeu",
+      "gateway": "https://gw.ipfs-lens.dev",
+      "status": "verified",
+      "httpStatus": 200,
+      "bytes": 138,
+      "checkedAt": "2026-12-15T13:54:40.099Z"
+    },
+    {
+      "name": "samples/aged-roofs.csv",
+      "cid": "bafkreifrnp23ah6obvofnc7tso24ubd55usi537gcopb6lrjfakcytmrdm",
+      "gateway": "https://ipfs.orbitor.dev",
+      "status": "verified",
+      "httpStatus": 200,
+      "bytes": 12993,
+      "checkedAt": "2026-12-15T13:54:40.370Z"
+    },
+    {
+      "name": "samples/aged-roofs.csv",
+      "cid": "bafkreifrnp23ah6obvofnc7tso24ubd55usi537gcopb6lrjfakcytmrdm",
+      "gateway": "https://gw.ipfs-lens.dev",
+      "status": "verified",
+      "httpStatus": 200,
+      "bytes": 12993,
+      "checkedAt": "2026-12-15T13:54:41.062Z"
+    },
+    {
+      "name": "samples/long-open-roofing-permits.csv",
+      "cid": "bafkreieyf3zk3jnxo74wdu4cbrnsdl2763szbzz6csuisbv6tz345btvcy",
+      "gateway": "https://ipfs.orbitor.dev",
+      "status": "verified",
+      "httpStatus": 200,
+      "bytes": 19468,
+      "checkedAt": "2026-12-15T13:54:41.368Z"
+    },
+    {
+      "name": "samples/long-open-roofing-permits.csv",
+      "cid": "bafkreieyf3zk3jnxo74wdu4cbrnsdl2763szbzz6csuisbv6tz345btvcy",
+      "gateway": "https://gw.ipfs-lens.dev",
+      "status": "verified",
+      "httpStatus": 200,
+      "bytes": 19468,
+      "checkedAt": "2026-12-15T13:54:42.812Z"
+    },
+    {
+      "name": "sources.json",
+      "cid": "bafkreifdf364gw3g74rdt6szrnw7lyr3mewhj2id7o45h3ewkaryqppzk4",
+      "gateway": "https://ipfs.orbitor.dev",
+      "status": "verified",
+      "httpStatus": 200,
+      "bytes": 8720,
+      "checkedAt": "2026-12-15T13:54:43.377Z"
+    },
+    {
+      "name": "sources.json",
+      "cid": "bafkreifdf364gw3g74rdt6szrnw7lyr3mewhj2id7o45h3ewkaryqppzk4",
+      "gateway": "https://gw.ipfs-lens.dev",
+      "status": "verified",
+      "httpStatus": 200,
+      "bytes": 8720,
+      "checkedAt": "2026-12-15T13:54:44.350Z"
+    },
+    {
+      "name": "tables",
+      "cid": "bafybeicot335venaq2ohmkpbtihxasyuxmz73v5gweciaesa7yilt5ts4e",
+      "gateway": "https://ipfs.orbitor.dev",
+      "status": "verified",
+      "httpStatus": 200,
+      "bytes": 457,
+      "checkedAt": "2026-12-15T13:54:44.689Z"
+    },
+    {
+      "name": "tables",
+      "cid": "bafybeicot335venaq2ohmkpbtihxasyuxmz73v5gweciaesa7yilt5ts4e",
+      "gateway": "https://gw.ipfs-lens.dev",
+      "status": "verified",
+      "httpStatus": 200,
+      "bytes": 457,
+      "checkedAt": "2026-12-15T13:54:45.627Z"
+    },
+    {
+      "name": "tables/businesses.parquet",
+      "cid": "bafybeie5yqcskfnul7scxcdgkl45goaqze4swzjbffme5iktfggrqguvmy",
+      "gateway": "https://ipfs.orbitor.dev",
+      "status": "verified",
+      "httpStatus": 200,
+      "bytes": 2722776,
+      "checkedAt": "2026-12-15T13:54:46.342Z"
+    },
+    {
+      "name": "tables/businesses.parquet",
+      "cid": "bafybeie5yqcskfnul7scxcdgkl45goaqze4swzjbffme5iktfggrqguvmy",
+      "gateway": "https://gw.ipfs-lens.dev",
+      "status": "verified",
+      "httpStatus": 200,
+      "bytes": 2722776,
+      "checkedAt": "2026-12-15T13:54:51.006Z"
+    },
+    {
+      "name": "tables/contractors.parquet",
+      "cid": "bafybeifr3dkp2wpn2hsf5q5ol5a2y2jhaak4wtncmpcdxdjwcye2syv6cy",
+      "gateway": "https://ipfs.orbitor.dev",
+      "status": "verified",
+      "httpStatus": 200,
+      "bytes": 1824809,
+      "checkedAt": "2026-12-15T13:54:52.653Z"
+    },
+    {
+      "name": "tables/contractors.parquet",
+      "cid": "bafybeifr3dkp2wpn2hsf5q5ol5a2y2jhaak4wtncmpcdxdjwcye2syv6cy",
+      "gateway": "https://gw.ipfs-lens.dev",
+      "status": "verified",
+      "httpStatus": 200,
+      "bytes": 1824809,
+      "checkedAt": "2026-12-15T13:54:54.638Z"
+    },
+    {
+      "name": "tables/hail_events.parquet",
+      "cid": "bafkreicc2vr3ssq5jgkpelosrmzdl3ktsiq3jm24fi67ltaavwocbnuau4",
+      "gateway": "https://ipfs.orbitor.dev",
+      "status": "verified",
+      "httpStatus": 200,
+      "bytes": 17502,
+      "checkedAt": "2026-12-15T13:54:55.386Z"
+    },
+    {
+      "name": "tables/hail_events.parquet",
+      "cid": "bafkreicc2vr3ssq5jgkpelosrmzdl3ktsiq3jm24fi67ltaavwocbnuau4",
+      "gateway": "https://gw.ipfs-lens.dev",
+      "status": "verified",
+      "httpStatus": 200,
+      "bytes": 17502,
+      "checkedAt": "2026-12-15T13:54:55.983Z"
+    },
+    {
+      "name": "tables/owners.parquet",
+      "cid": "bafybeibbqzcr5m4wrayrwyr77htvvswnm4lka3cmzitcsgfnjgpvb6bbgm",
+      "gateway": "https://ipfs.orbitor.dev",
+      "status": "verified",
+      "httpStatus": 200,
+      "bytes": 18528256,
+      "checkedAt": "2026-12-15T13:54:56.761Z"
+    },
+    {
+      "name": "tables/owners.parquet",
+      "cid": "bafybeibbqzcr5m4wrayrwyr77htvvswnm4lka3cmzitcsgfnjgpvb6bbgm",
+      "gateway": "https://gw.ipfs-lens.dev",
+      "status": "verified",
+      "httpStatus": 200,
+      "bytes": 18528256,
+      "checkedAt": "2026-12-15T13:55:01.260Z"
+    },
+    {
+      "name": "tables/permits.parquet",
+      "cid": "bafybeibiv4okos2anj54l75xxz2dcehamqsobss2jwlcez3bc5l2ilmmdu",
+      "gateway": "https://ipfs.orbitor.dev",
+      "status": "verified",
+      "httpStatus": 200,
+      "bytes": 108187324,
+      "checkedAt": "2026-12-15T13:55:08.463Z"
+    },
+    {
+      "name": "tables/permits.parquet",
+      "cid": "bafybeibiv4okos2anj54l75xxz2dcehamqsobss2jwlcez3bc5l2ilmmdu",
+      "gateway": "https://gw.ipfs-lens.dev",
+      "status": "verified",
+      "httpStatus": 200,
+      "bytes": 108187324,
+      "checkedAt": "2026-12-15T13:55:41.243Z"
+    },
+    {
+      "name": "tables/properties.parquet",
+      "cid": "bafybeidm3r63mpkcd5f6ttr6xlztwfgnslcxtkuhjhry3ww4bxnfz3smy4",
+      "gateway": "https://ipfs.orbitor.dev",
+      "status": "verified",
+      "httpStatus": 200,
+      "bytes": 37591987,
+      "checkedAt": "2026-12-15T13:58:13.434Z"
+    },
+    {
+      "name": "tables/properties.parquet",
+      "cid": "bafybeidm3r63mpkcd5f6ttr6xlztwfgnslcxtkuhjhry3ww4bxnfz3smy4",
+      "gateway": "https://gw.ipfs-lens.dev",
+      "status": "verified",
+      "httpStatus": 200,
+      "bytes": 37591987,
+      "checkedAt": "2026-12-15T13:58:21.719Z"
+    },
+    {
+      "name": "tables/roofing_permits.parquet",
+      "cid": "bafybeihimdi5vvwezfrmceed37xy2wusgwnykchtpvsbo7bpizbzh5qcpi",
+      "gateway": "https://ipfs.orbitor.dev",
+      "status": "verified",
+      "httpStatus": 200,
+      "bytes": 2580836,
+      "checkedAt": "2026-12-15T13:58:39.150Z"
+    },
+    {
+      "name": "tables/roofing_permits.parquet",
+      "cid": "bafybeihimdi5vvwezfrmceed37xy2wusgwnykchtpvsbo7bpizbzh5qcpi",
+      "gateway": "https://gw.ipfs-lens.dev",
+      "status": "verified",
+      "httpStatus": 200,
+      "bytes": 2580836,
+      "checkedAt": "2026-12-15T13:58:46.088Z"
+    },
+    {
+      "name": "manifest.json",
+      "cid": "bafkreibv5clhplwtcex33bc27s55rzpv4uitlchm7ohdqogfffwizzpasu",
+      "gateway": "https://ipfs.orbitor.dev",
+      "status": "verified",
+      "httpStatus": 200,
+      "bytes": 5394,
+      "checkedAt": "2026-12-15T13:58:47.003Z"
+    },
+    {
+      "name": "manifest.json",
+      "cid": "bafkreibv5clhplwtcex33bc27s55rzpv4uitlchm7ohdqogfffwizzpasu",
+      "gateway": "https://gw.ipfs-lens.dev",
+      "status": "verified",
+      "httpStatus": 200,
+      "bytes": 5394,
+      "checkedAt": "2026-12-15T13:58:48.233Z"
+    }
+  ],
+  "unpinned": [
+    {
+      "provider": "pinata",
+      "label": "travis-oracle-20261027T080415Z"
+    },
+    {
+      "provider": "pinata",
+      "label": "travis-oracle-20261027T082005Z"
+    },
+    {
+      "provider": "pinata",
+      "label": "travis-oracle-20261027T100024Z"
+    },
+    {
+      "provider": "pinata",
+      "label": "travis-oracle-20261027T145411Z"
+    },
+    {
+      "provider": "pinata",
+      "label": "travis-oracle-20261027T154926Z"
+    },
+    {
+      "provider": "pinata",
+      "label": "travis-oracle-20261027T163102Z"
+    },
+    {
+      "provider": "pinata",
+      "label": "travis-oracle-20261103T000743Z"
+    },
+    {
+      "provider": "pinata",
+      "label": "travis-oracle-20261110T005731Z"
+    },
+    {
+      "provider": "pinata",
+      "label": "travis-oracle-20261117T011042Z"
+    }
+  ]
+}
